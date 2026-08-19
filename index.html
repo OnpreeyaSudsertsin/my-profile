@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile - Opor</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: linear-gradient(135deg, #fff0f6, #eefbea);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 30px;
+            padding: 45px;
+            box-shadow: 0 15px 40px rgba(180, 130, 150, 0.18);
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .profile-icon {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f7b7d2, #cdecc5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+            box-shadow: 0 8px 20px rgba(210, 150, 180, 0.25);
+        }
+
+        h1 {
+            color: #d96b9b;
+            font-size: 38px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #789b72;
+            font-size: 18px;
+        }
+
+        .section {
+            margin-top: 25px;
+            padding: 25px;
+            background: #fff9fc;
+            border-radius: 20px;
+            border-left: 6px solid #efb0ca;
+        }
+
+        .section.green {
+            background: #f6fcf3;
+            border-left: 6px solid #bdddb5;
+        }
+
+        h2 {
+            color: #d96b9b;
+            margin-bottom: 18px;
+            font-size: 23px;
+        }
+
+        .green h2 {
+            color: #789b72;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 12px;
+            font-size: 17px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #c85f8d;
+        }
+
+        .value {
+            color: #444;
+        }
+
+        .about-text {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #999;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            .info {
+                grid-template-columns: 1fr;
+                gap: 5px;
+                margin-bottom: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ส่วนหัว -->
+        <div class="profile-header">
+            <div class="profile-icon">🌷</div>
+
+            <h1>สวัสดีค่ะ 👋</h1>
+
+            <p class="subtitle">
+                ยินดีที่ได้รู้จักนะคะ ♡
+            </p>
+        </div>
+
+
+        <!-- ข้อมูลส่วนตัว -->
+        <div class="section">
+            <h2>ข้อมูลส่วนตัว</h2>
+
+            <div class="info">
+                <div class="label">ชื่อ</div>
+                <div class="value">อรปรียา สุดเสริฐสิน</div>
+
+                <div class="label">ชื่อเล่น</div>
+                <div class="value">Opor</div>
+
+                <div class="label">รหัสนักศึกษา</div>
+                <div class="value">6823765612</div>
+
+                <div class="label">มหาวิทยาลัย</div>
+                <div class="value">มหาวิทยาลัยธรรมศาสตร์</div>
+
+                <div class="label">คณะ</div>
+                <div class="value">วิทยาลัยนวัตกรรม</div>
+
+                <div class="label">สาขา</div>
+                <div class="value">นวัตกรรมและการแปรรูปทางดิจิทัล</div>
+            </div>
+        </div>
+
+
+        <!-- เกี่ยวกับฉัน -->
+        <div class="section green">
+            <h2>เกี่ยวกับฉัน 🌱</h2>
+
+            <p class="about-text">
+                สวัสดีค่ะ ฉันชื่ออรปรียา ชื่อเล่น Opor
+                เป็นนักศึกษามหาวิทยาลัยธรรมศาสตร์
+                จากวิทยาลัยนวัตกรรม สาขานวัตกรรมและการแปรรูปทางดิจิทัล
+                มีความสนใจด้านเทคโนโลยี การเขียนโปรแกรม
+                และการพัฒนาทักษะด้านดิจิทัล
+            </p>
+        </div>
+
+
+        <footer>
+            Made with ♡ by Opor
+        </footer>
+
+    </div>
+
+</body>
+</html>
